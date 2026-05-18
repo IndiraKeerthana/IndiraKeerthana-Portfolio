@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Work — Indira Keerthana</title>
+<meta name="description" content="Projects by Pulla Indira Keerthana — Full Stack Developer & AI Enthusiast."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="shared.css"/>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">indira.dev</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="work.html" class="active">Work</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Say hello</a>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="work.html">Work</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>My <em>work</em></h1>
+    <p>A collection of projects I've built — spanning web platforms, desktop tools, database systems, and everything in between.</p>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ALL PROJECTS -->
+  <section>
+    <div class="sec-header">
+      <span class="sec-num">03</span>
+      <span class="sec-title">All projects</span>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- FEATURED: Henosis -->
+      <div class="proj-card featured">
+        <div class="proj-top">
+          <div class="proj-name">Henosis</div>
+          <span class="proj-badge">Featured</span>
+        </div>
+        <p class="proj-desc">Carbon footprint intelligence platform — analyzes emissions for individuals and industries, with data-driven insights and actionable recommendations to reduce environmental impact. A project focused on meaningful tech for the planet.</p>
+        <div class="proj-footer">
+          <div class="proj-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">C</span>
+          </div>
+          <a href="https://github.com/IndiraKeerthana/Henosis" target="_blank" class="proj-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Traceera -->
+      <div class="proj-card featured">
+        <div class="proj-top">
+          <div class="proj-name">Traceera Digital Compass</div>
+          <span class="proj-badge">Featured</span>
+        </div>
+        <p class="proj-desc">Tracks the digital footprint left by a person — surfaces vulnerabilities that could be exploited by hackers and helps users understand their online exposure. Built with a modern React + TypeScript stack.</p>
+        <div class="proj-footer">
+          <div class="proj-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Vite</span>
+            <span class="tech-tag">Tailwind CSS</span>
+            <span class="tech-tag">shadcn/ui</span>
+          </div>
+          <a href="https://github.com/IndiraKeerthana/traceera-digital-compass" target="_blank" class="proj-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Code Quality Analyzer -->
+      <div class="proj-card">
+        <div class="proj-top">
+          <div class="proj-name">Code Quality Analyzer</div>
+        </div>
+        <p class="proj-desc">JavaFX desktop application that analyzes Java source files, computes 29 critical code quality metrics, generates a percentage score, and renders a formatted HTML dashboard report for review.</p>
+        <div class="proj-footer">
+          <div class="proj-tech">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">JavaFX</span>
+            <span class="tech-tag">HTML</span>
+          </div>
+          <a href="https://github.com/IndiraKeerthana/Code-Quality-Analyzer" target="_blank" class="proj-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Amazon Replica -->
+      <div class="proj-card">
+        <div class="proj-top">
+          <div class="proj-name">Amazon Web Replica</div>
+        </div>
+        <p class="proj-desc">Full Amazon website replica with multiple pages — product listings, shopping cart, and checkout flows — built entirely with vanilla HTML, CSS, and JavaScript.</p>
+        <div class="proj-footer">
+          <div class="proj-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <a href="https://github.com/IndiraKeerthana/javascript-amazon-project-main" target="_blank" class="proj-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Train Ticket Portal -->
+      <div class="proj-card">
+        <div class="proj-top">
+          <div class="proj-name">Train Ticket Booking Portal</div>
+        </div>
+        <p class="proj-desc">A full booking portal to book, cancel, and confirm train tickets. Powered by a relational database backend with complete DBMS integration for managing ticket records.</p>
+        <div class="proj-footer">
+          <div class="proj-tech">
+            <span class="tech-tag">DBMS</span>
+            <span class="tech-tag">SQL</span>
+          </div>
+          <a href="https://github.com/IndiraKeerthana/Train-Ticket-Booking-Portal" target="_blank" class="proj-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- 2-col for smaller projects -->
+      <div class="proj-grid-2">
+        <div class="proj-card">
+          <div class="proj-top">
+            <div class="proj-name" style="font-size:1rem">Expense Tracker</div>
+          </div>
+          <p class="proj-desc" style="font-size:13px">CRUD-based expense tracking application in Python — add, edit, delete, and categorize your spending.</p>
+          <div class="proj-footer">
+            <div class="proj-tech">
+              <span class="tech-tag">Python</span>
+            </div>
+            <a href="https://github.com/IndiraKeerthana/Expense-Tracker" target="_blank" class="proj-link">View</a>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-top">
+            <div class="proj-name" style="font-size:1rem">Task Tracker</div>
+          </div>
+          <p class="proj-desc" style="font-size:13px">Console-based task management in Java — create, update, and complete tasks entirely from the terminal.</p>
+          <div class="proj-footer">
+            <div class="proj-tech">
+              <span class="tech-tag">Java</span>
+            </div>
+            <a href="https://github.com/IndiraKeerthana/Task-Tracker" target="_blank" class="proj-link">View</a>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-top">
+            <div class="proj-name" style="font-size:1rem">Basic WebPage HTML/CSS</div>
+          </div>
+          <p class="proj-desc" style="font-size:13px">A collection of basic web pages built from scratch using semantic HTML and styled CSS — foundations of the web.</p>
+          <div class="proj-footer">
+            <div class="proj-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+            </div>
+            <a href="https://github.com/IndiraKeerthana/Basic-WebPage-HTML-CSS" target="_blank" class="proj-link">View</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CTA -->
+  <section style="text-align:center;padding:3rem 2.5rem">
+    <p style="color:var(--text2);margin-bottom:1.5rem;font-size:15px">Want to see more or collaborate on something?</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a href="https://github.com/IndiraKeerthana" target="_blank" class="btn-ghost">View GitHub →</a>
+      <a href="contact.html" class="btn-primary">Get in touch</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2025 Pulla Indira Keerthana</span>
+    <div class="footer-links">
+      <a href="https://github.com/IndiraKeerthana" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/indira-keerthana-pulla/" target="_blank">LinkedIn</a>
+      <a href="mailto:p.indirakeerthana@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+</script>
+</body>
+</html>
