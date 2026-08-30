@@ -4,13 +4,12 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Indira Keerthana — Portfolio</title>
-<meta name="description" content="Full Stack Developer & AI Enthusiast — CS Undergrad building impactful software."/>
+<meta name="description" content="Backend Developer | MERN Stack | Agentic AI | LLM Applications | CSE Undergrad"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="shared.css"/>
+<link rel="stylesheet" href="./shared.css"/>
 </head>
 <body>
-
 <nav>
   <a href="index.html" class="nav-logo">indira.dev</a>
   <ul class="nav-links">
@@ -20,26 +19,23 @@
     <li><a href="contact.html">Contact</a></li>
   </ul>
   <a href="contact.html" class="nav-cta">Say hello</a>
-  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+  <button class="nav-hamburger" onclick="toggleMenu()">&#9776;</button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="work.html">Work</a>
-  <a href="contact.html">Contact</a>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="work.html">Work</a><a href="contact.html">Contact</a>
 </div>
-
 <main>
   <section class="hero">
     <div class="hero-tag">Available for opportunities</div>
     <h1>Pulla <em>Indira</em><br>Keerthana</h1>
-    <p class="hero-sub">Full Stack Developer &amp; AI Enthusiast building things that matter — from carbon intelligence platforms to code quality analyzers and digital footprint trackers.</p>
+    <p class="hero-sub">Backend Developer & AI Enthusiast building things that matter — MERN Stack, Agentic AI, LLM Applications, and scalable systems. Currently levelling up on DSA.</p>
     <div class="hero-chips">
-      <span class="chip hi">Full Stack Developer</span>
-      <span class="chip hi">AI Enthusiast</span>
+      <span class="chip hi">Backend Developer</span>
+      <span class="chip hi">Agentic AI · LLM</span>
+      <span class="chip hi">Full Stack</span>
       <span class="chip">CS Undergrad · Graduating 2028</span>
       <span class="chip">MERN Stack</span>
-      <span class="chip">Java</span>
+      <span class="chip dsa" style="color:#fba99f;border-color:rgba(248,112,96,.3);background:rgba(248,112,96,.07)">DSA Learner</span>
     </div>
     <div class="hero-actions">
       <a href="work.html" class="btn-primary">View my work</a>
@@ -54,34 +50,32 @@
 
   <div class="section-divider"></div>
 
-  <!-- QUICK SKILLS STRIP -->
   <section style="padding:3rem 2.5rem">
     <div class="sec-header">
       <span class="sec-num">—</span>
       <span class="sec-title" style="font-size:1.2rem">What I work with</span>
       <div class="sec-line"></div>
     </div>
-    <div class="skill-row">
-      <div class="skill-tags">
-        <span class="skill-tag main">MERN Stack</span>
-        <span class="skill-tag lang">JavaScript</span>
-        <span class="skill-tag lang">TypeScript</span>
-        <span class="skill-tag lang">Java</span>
-        <span class="skill-tag lang">Python</span>
-        <span class="skill-tag lang">C</span>
-        <span class="skill-tag tool">React</span>
-        <span class="skill-tag tool">Tailwind CSS</span>
-        <span class="skill-tag tool">Vite</span>
-        <span class="skill-tag tool">DBMS</span>
-        <span class="skill-tag main">Problem Solving</span>
-        <span class="skill-tag main">Web Applications</span>
-      </div>
+    <div class="skill-tags" style="display:flex;flex-wrap:wrap;gap:6px">
+      <span class="skill-tag main">MERN Stack</span>
+      <span class="skill-tag main">FastAPI</span>
+      <span class="skill-tag main">Agentic AI</span>
+      <span class="skill-tag main">LLM Applications</span>
+      <span class="skill-tag lang">JavaScript</span>
+      <span class="skill-tag lang">TypeScript</span>
+      <span class="skill-tag lang">Java</span>
+      <span class="skill-tag lang">Python</span>
+      <span class="skill-tag lang">C</span>
+      <span class="skill-tag tool">React</span>
+      <span class="skill-tag tool">Tailwind CSS</span>
+      <span class="skill-tag tool">Vite</span>
+      <span class="skill-tag tool">DBMS</span>
+      <span class="skill-tag dsa">DSA · Learning</span>
     </div>
   </section>
 
   <div class="section-divider"></div>
 
-  <!-- FEATURED PROJECTS -->
   <section style="padding:4rem 2.5rem">
     <div class="sec-header">
       <span class="sec-num">Featured</span>
@@ -96,31 +90,21 @@
         </div>
         <p class="proj-desc">Carbon footprint intelligence platform — analyzes emissions for individuals and industries, with data-driven insights and actionable recommendations to reduce environmental impact.</p>
         <div class="proj-footer">
-          <div class="proj-tech">
-            <span class="tech-tag">HTML</span>
-            <span class="tech-tag">JavaScript</span>
-            <span class="tech-tag">CSS</span>
-            <span class="tech-tag">C</span>
-          </div>
+          <div class="proj-tech"><span class="tech-tag">HTML</span><span class="tech-tag">JavaScript</span><span class="tech-tag">CSS</span><span class="tech-tag">C</span></div>
           <a href="https://github.com/IndiraKeerthana/Henosis" target="_blank" class="proj-link">View project</a>
         </div>
       </div>
-      <div class="proj-card">
+      <div class="proj-card featured">
         <div class="proj-top">
           <div class="proj-name">Traceera Digital Compass</div>
+          <span class="proj-badge">Featured</span>
         </div>
         <p class="proj-desc">Tracks the digital footprint left by a person — surfaces vulnerabilities that could be exploited by hackers and helps users understand their online exposure.</p>
         <div class="proj-footer">
-          <div class="proj-tech">
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">TypeScript</span>
-            <span class="tech-tag">Vite</span>
-            <span class="tech-tag">Tailwind</span>
-          </div>
+          <div class="proj-tech"><span class="tech-tag">React</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Vite</span><span class="tech-tag">Tailwind</span></div>
           <a href="https://github.com/IndiraKeerthana/traceera-digital-compass" target="_blank" class="proj-link">View project</a>
         </div>
       </div>
-    </div>
       <div class="proj-card">
         <div class="proj-top">
           <div class="proj-name">TradeFlow</div>
@@ -128,13 +112,8 @@
         </div>
         <p class="proj-desc">A Zerodha-inspired stock trading platform — real-time market data, portfolio tracking, and order management. Built with the MERN stack.</p>
         <div class="proj-footer">
-          <div class="proj-tech">
-            <span class="tech-tag">MongoDB</span>
-            <span class="tech-tag">Express</span>
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Node.js</span>
-          </div>
-          <a href="work.html" class="proj-link">See all projects</a>
+          <div class="proj-tech"><span class="tech-tag">MongoDB</span><span class="tech-tag">Express</span><span class="tech-tag">React</span><span class="tech-tag">Node.js</span></div>
+          <a href="https://github.com/IndiraKeerthana/Trade-Flow" target="_blank" class="proj-link">View project</a>
         </div>
       </div>
     </div>
@@ -142,8 +121,34 @@
       <a href="work.html" class="btn-ghost">See all projects →</a>
     </div>
   </section>
-</main>
 
+  <div class="section-divider"></div>
+
+  <section style="padding:3rem 2.5rem">
+    <div class="sec-header">
+      <span class="sec-num">—</span>
+      <span class="sec-title" style="font-size:1.2rem">Currently learning</span>
+      <div class="sec-line"></div>
+    </div>
+    <div class="dsa-strip">
+      <div class="dsa-card">
+        <div class="dsa-icon">📚</div>
+        <div class="dsa-label">Data Structures</div>
+        <div class="dsa-sub">Arrays · Linked Lists · Trees · Graphs · Stacks · Queues</div>
+      </div>
+      <div class="dsa-card">
+        <div class="dsa-icon">⚡</div>
+        <div class="dsa-label">Algorithms</div>
+        <div class="dsa-sub">Sorting · Searching · Recursion · Dynamic Programming</div>
+      </div>
+      <div class="dsa-card">
+        <div class="dsa-icon">🤖</div>
+        <div class="dsa-label">Agentic AI & LLMs</div>
+        <div class="dsa-sub">Building intelligent agents and LLM-powered applications</div>
+      </div>
+    </div>
+  </section>
+</main>
 <footer>
   <div class="footer-inner">
     <span>© 2025 Pulla Indira Keerthana</span>
@@ -154,9 +159,6 @@
     </div>
   </div>
 </footer>
-
-<script>
-function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
-</script>
+<script>function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}</script>
 </body>
 </html>
